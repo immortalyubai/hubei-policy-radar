@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generatedAt": "2026-11-30T23:24:54.911Z",
+    "generatedAt": "2026-12-01T16:05:15.004Z",
     "scope": "湖北省与武汉市优先",
     "updateIntervalMinutes": 120,
-    "lastCollectionCount": 27,
+    "lastCollectionCount": 28,
     "successfulSources": 5,
     "failedSources": 0
   },
@@ -741,6 +741,42 @@
       ]
     },
     {
+      "id": "hubei-jxt-files-46db9917509c",
+      "title": "关于开展2026年度湖北省电子信息工程专业职称评审申报工作的通知",
+      "itemType": "application",
+      "regionName": "湖北省",
+      "cityName": null,
+      "publisherName": "湖北省经济和信息化厅",
+      "summary": "各市、州、直管市、神农架林区人社局（职改办）、经信局，各企事业单位：根据省职改办《关于做好2026年度全省职称评审工作的通知》（鄂职改办〔2026〕35号）文件要求，结合我办工作实际，现就做好2026年度电子信息工程专业正高级、高级、中级、初级职称评审申报工作有关事项通知如下：一、申报对象范围电子信息工程专业职称评审申报对象包括在我省各类企事业单位、社会团体、个体经济组织等（以下称“用人单位”）专业技术岗位上从事专业技术工作，与用人单位建立劳动（聘用）关系的专业技术人员；在我省从事本专业技术工作的自由职业者；在我省就业的港澳台本专业技术人员，以及持有外国人来华工作许可证、外国人永居证、湖北省海外高层次人才居住证的外籍本专业技术人员。我办具体评审服务范围为：省直有关单位员级、初级、中级、高级（正、副高）申报人员；武汉市、襄阳市正高级申报人员；其他市州副高级及以上申报人员。以下情形人员不得申报本专业职称评审：（一）公务员（含参公管理工作人员）不得申报。（二）已退休人员不得申报。（三）受到刑事处罚、政务处分、党纪处分、行政处分等，刑期或处分期（含影响期）未满的不得申报。因涉嫌违纪违法，被纪检",
+      "applicationTargets": null,
+      "benefits": null,
+      "topics": [
+        "人工智能",
+        "人才计划",
+        "惠企资金"
+      ],
+      "publishedAt": "2026-09-21",
+      "deadlineAt": "2026-12-31",
+      "lifecycleStatus": "open",
+      "verificationStatus": "official_verified",
+      "primaryUrl": "https://jxt.hubei.gov.cn/fbjd/zc/qtzdgkwj/gwfb/202609/t20260922_6020215.shtml",
+      "primarySourceType": "official_site",
+      "primarySourceName": "湖北省经信厅公开文件",
+      "sourceCount": 1,
+      "score": 97,
+      "screeningReason": "可申报事项；命中重点产业或企业关键词；存在明确资金或奖励信号；30 天内截止。",
+      "documentNumber": null,
+      "discoveredAt": "2026-09-22T11:38:31.990Z",
+      "sourceLinks": [
+        {
+          "label": "打开官网原文",
+          "url": "https://jxt.hubei.gov.cn/fbjd/zc/qtzdgkwj/gwfb/202609/t20260922_6020215.shtml",
+          "sourceType": "official_site",
+          "sourceName": "湖北省经信厅公开文件"
+        }
+      ]
+    },
+    {
       "id": "hubei-kjt-notices-58f536c23150",
       "title": "省科技厅关于开展2026年度湖北省财政科技专项资金“先补后股”项目申报工作的通知",
       "itemType": "application",
@@ -1123,6 +1159,43 @@
       ]
     },
     {
+      "id": "hubei-jxt-files-fbab228500c1",
+      "title": "省经信厅关于印发《湖北省推动“人工智能+制造”若干措施》的通知",
+      "itemType": "application",
+      "regionName": "湖北省",
+      "cityName": null,
+      "publisherName": "湖北省经济和信息化厅",
+      "summary": "各市、州、直管市、神农架林区经信局：现将《湖北省推动“人工智能+制造”若干措施》印发给你们，请结合实际，抓好贯彻落实。附件：湖北省推动“人工智能+制造”若干措施湖北省经济和信息化厅2026年11月26日附件湖北省推动“人工智能+制造”若干措施为贯彻工信部等八部门《“人工智能+制造”专项行动实施意见》，落实《湖北省“人工智能+制造”专项行动实施方案》，推动人工智能与制造业深度融合、双向赋能，制定本措施。一、支持产业化技术攻关。聚焦光电子信息、汽车制造、人工智能（含具身智能）等先进制造业重点产业链，实施行业大模型、工业智能体、智能装备、智能终端等产业化技术攻关项目。采用“揭榜挂帅”方式，对省级产业化技术攻关项目按照研发投入的15%-30%予以补助，单个项目不超过3000万元。对入围工信部工业和信息化领域创新任务“揭榜挂帅”（人工智能相关方向）名单的项目，优先纳入省级“揭榜挂帅”支持范围。二、加强工业数据开发利用。支持企业研发工业高质量数据集，开展工业数据合规归集、清洗标注和知识图谱建设，构建行业通识数据集和行业专识数据集。建立工业数据集培育库，对为模型训练、智能体研发提供数据支撑、示范成效",
+      "applicationTargets": null,
+      "benefits": null,
+      "topics": [
+        "人工智能",
+        "成果转化",
+        "科创赛事",
+        "智能制造"
+      ],
+      "publishedAt": "2026-11-26",
+      "deadlineAt": null,
+      "lifecycleStatus": "pending_deadline",
+      "verificationStatus": "official_verified",
+      "primaryUrl": "https://jxt.hubei.gov.cn/fbjd/zc/qtzdgkwj/gwfb/202612/t20261201_6138246.shtml",
+      "primarySourceType": "official_site",
+      "primarySourceName": "湖北省经信厅公开文件",
+      "sourceCount": 1,
+      "score": 93,
+      "screeningReason": "可申报事项；命中重点产业或企业关键词；存在明确资金或奖励信号；近 7 天发布。",
+      "documentNumber": null,
+      "discoveredAt": "2026-12-01T16:05:15.004Z",
+      "sourceLinks": [
+        {
+          "label": "打开官网原文",
+          "url": "https://jxt.hubei.gov.cn/fbjd/zc/qtzdgkwj/gwfb/202612/t20261201_6138246.shtml",
+          "sourceType": "official_site",
+          "sourceName": "湖北省经信厅公开文件"
+        }
+      ]
+    },
+    {
       "id": "east-lake-notices-7e2c2dd028fd",
       "title": "关于组织申报2027年省预算内服务业专项资金项目工作的通知",
       "itemType": "application",
@@ -1229,42 +1302,6 @@
           "url": "https://kjt.hubei.gov.cn/kjdt/tzgg/202610/t20261027_6041340.shtml",
           "sourceType": "official_site",
           "sourceName": "湖北省科技厅通知公告"
-        }
-      ]
-    },
-    {
-      "id": "hubei-jxt-files-46db9917509c",
-      "title": "关于开展2026年度湖北省电子信息工程专业职称评审申报工作的通知",
-      "itemType": "application",
-      "regionName": "湖北省",
-      "cityName": null,
-      "publisherName": "湖北省经济和信息化厅",
-      "summary": "各市、州、直管市、神农架林区人社局（职改办）、经信局，各企事业单位：根据省职改办《关于做好2026年度全省职称评审工作的通知》（鄂职改办〔2026〕35号）文件要求，结合我办工作实际，现就做好2026年度电子信息工程专业正高级、高级、中级、初级职称评审申报工作有关事项通知如下：一、申报对象范围电子信息工程专业职称评审申报对象包括在我省各类企事业单位、社会团体、个体经济组织等（以下称“用人单位”）专业技术岗位上从事专业技术工作，与用人单位建立劳动（聘用）关系的专业技术人员；在我省从事本专业技术工作的自由职业者；在我省就业的港澳台本专业技术人员，以及持有外国人来华工作许可证、外国人永居证、湖北省海外高层次人才居住证的外籍本专业技术人员。我办具体评审服务范围为：省直有关单位员级、初级、中级、高级（正、副高）申报人员；武汉市、襄阳市正高级申报人员；其他市州副高级及以上申报人员。以下情形人员不得申报本专业职称评审：（一）公务员（含参公管理工作人员）不得申报。（二）已退休人员不得申报。（三）受到刑事处罚、政务处分、党纪处分、行政处分等，刑期或处分期（含影响期）未满的不得申报。因涉嫌违纪违法，被纪检",
-      "applicationTargets": null,
-      "benefits": null,
-      "topics": [
-        "人工智能",
-        "人才计划",
-        "惠企资金"
-      ],
-      "publishedAt": "2026-09-21",
-      "deadlineAt": "2026-12-31",
-      "lifecycleStatus": "open",
-      "verificationStatus": "official_verified",
-      "primaryUrl": "https://jxt.hubei.gov.cn/fbjd/zc/qtzdgkwj/gwfb/202609/t20260922_6020215.shtml",
-      "primarySourceType": "official_site",
-      "primarySourceName": "湖北省经信厅公开文件",
-      "sourceCount": 1,
-      "score": 93,
-      "screeningReason": "可申报事项；命中重点产业或企业关键词；存在明确资金或奖励信号。",
-      "documentNumber": null,
-      "discoveredAt": "2026-09-22T11:38:31.990Z",
-      "sourceLinks": [
-        {
-          "label": "打开官网原文",
-          "url": "https://jxt.hubei.gov.cn/fbjd/zc/qtzdgkwj/gwfb/202609/t20260922_6020215.shtml",
-          "sourceType": "official_site",
-          "sourceName": "湖北省经信厅公开文件"
         }
       ]
     },
@@ -2585,6 +2622,75 @@
           "url": "https://mp.weixin.qq.com/s/4tzSn5DZSVghOIbdFYPYUA",
           "sourceType": "wechat",
           "sourceName": "武汉科技创新"
+        }
+      ]
+    },
+    {
+      "id": "hubei-kjt-notices-d9a7bb8e85e8",
+      "title": "关于征集2027年度国家自然科学基金湖北人形机器人联合基金重大专项项目指南建议的通知",
+      "itemType": "application",
+      "regionName": "湖北省",
+      "cityName": null,
+      "publisherName": "湖北省科学技术厅",
+      "summary": "各有关单位：根据2027年度国家自然科学基金湖北人形机器人联合基金项目工作安排，现开展2027年度人形机器人联合基金项目指南建议征集工作。现将有关要求通知如下：一、项目定位紧密结合国家战略和重大需求，以联合基金为纽带，集聚全国顶尖科研团队，围绕多技能通用人形机器人创成、感知控制与人机交互等领域的前沿科学问题和关键技术问题，开展基础性、前瞻性和创新性研究，形成一批重大科研成果，推动国家人形机器人研发领域基础理论突破和技术创新应用，引领地方人形机器人从基础研究、技术开发到产业全链条发展，培育发展新质生产力。二、指南领域方向及项目类型聚焦人形机器人研发领域基础理论研究及技术创新应用，包括机器人本体、环境感知、认知推理、人机交互、规划控制、系统集成、应用场景等，尤其是类脑感知、人机交互、运动执行、运动控制、灵巧操作等方向，推动以工程与材料科学为主，覆盖信息科学、生命科学的基础理论研究、前沿探索研究和学科交叉研究。项目类型分为重大项目和重点项目，其中重大项目单项额度1200万元，主要面向需求牵引的湖北人形机器人重大装备研发、人形机器人体系化攻关等；重点项目单项额度350万元，主要面向人形机器人相",
+      "applicationTargets": null,
+      "benefits": null,
+      "topics": [
+        "人才计划",
+        "生物医药"
+      ],
+      "publishedAt": "2026-11-30",
+      "deadlineAt": null,
+      "lifecycleStatus": "pending_deadline",
+      "verificationStatus": "official_verified",
+      "primaryUrl": "https://kjt.hubei.gov.cn/kjdt/tzgg/202611/t20261130_6137419.shtml",
+      "primarySourceType": "official_site",
+      "primarySourceName": "湖北省科技厅通知公告",
+      "sourceCount": 1,
+      "score": 83,
+      "screeningReason": "可申报事项；命中重点产业或企业关键词；近 7 天发布。",
+      "documentNumber": null,
+      "discoveredAt": "2026-12-01T16:05:15.004Z",
+      "sourceLinks": [
+        {
+          "label": "打开官网原文",
+          "url": "https://kjt.hubei.gov.cn/kjdt/tzgg/202611/t20261130_6137419.shtml",
+          "sourceType": "official_site",
+          "sourceName": "湖北省科技厅通知公告"
+        }
+      ]
+    },
+    {
+      "id": "hubei-kjt-notices-14b123104f25",
+      "title": "关于征集2027年度国家自然科学基金湖北量子联合基金重大专项项目指南建议的通知",
+      "itemType": "application",
+      "regionName": "湖北省",
+      "cityName": null,
+      "publisherName": "湖北省科学技术厅",
+      "summary": "各有关单位：根据2027年度国家自然科学基金湖北量子联合基金重大专项（以下简称“量子联合基金”）项目工作安排，现开展2027年度量子联合基金项目指南建议征集工作。现将有关要求通知如下：一、指南领域方向及项目类型聚焦量子信息科学方面的基础理论研究及应用研究，包括量子通信、量子计算、量子精密测量等，推动基于典型应用场景的量子信息技术及相关学科的理论研究、前沿探索研究和学科交叉研究。项目类型分为重大项目和重点项目，其中重大项目单项额度1000－2000万元，主要面向需求牵引的量子领域重大科研任务体系化攻关和重大仪器装备研究等；重点项目单项额度350万元，主要面向量子领域相关前沿理论探索和关键核心技术研究等。二、指南推荐方式充分体现我省产业需求、优势和特色，面向具有国家自然科学基金依托单位的在鄂高校、科研院所，以及我省量子领域相关重点企业征集指南建议。鼓励相关企业，联合省内外具有国家自然科学基金依托单位的重点高校、科研院所，共同提出项目指南建议。同一个单位推荐指南数超过3项的，需写明各指南之间的有机联系和整体目标的有效实现。三、指南建议要求1．科学性。聚焦科学问题，提炼精准，特色鲜明，具备创新",
+      "applicationTargets": null,
+      "benefits": null,
+      "topics": [
+        "人才计划"
+      ],
+      "publishedAt": "2026-11-30",
+      "deadlineAt": null,
+      "lifecycleStatus": "pending_deadline",
+      "verificationStatus": "official_verified",
+      "primaryUrl": "https://kjt.hubei.gov.cn/kjdt/tzgg/202611/t20261130_6137412.shtml",
+      "primarySourceType": "official_site",
+      "primarySourceName": "湖北省科技厅通知公告",
+      "sourceCount": 1,
+      "score": 83,
+      "screeningReason": "可申报事项；命中重点产业或企业关键词；近 7 天发布。",
+      "documentNumber": null,
+      "discoveredAt": "2026-12-01T16:05:15.004Z",
+      "sourceLinks": [
+        {
+          "label": "打开官网原文",
+          "url": "https://kjt.hubei.gov.cn/kjdt/tzgg/202611/t20261130_6137412.shtml",
+          "sourceType": "official_site",
+          "sourceName": "湖北省科技厅通知公告"
         }
       ]
     },
@@ -4065,7 +4171,7 @@
       "primarySourceName": "东湖高新区通知公告",
       "sourceCount": 1,
       "score": 77,
-      "screeningReason": "可申报事项；存在明确资金或奖励信号；近 7 天发布。",
+      "screeningReason": "可申报事项；存在明确资金或奖励信号。",
       "documentNumber": null,
       "discoveredAt": "2026-11-25T14:22:22.138Z",
       "sourceLinks": [
@@ -5276,7 +5382,7 @@
       "primarySourceName": "东湖高新区通知公告",
       "sourceCount": 1,
       "score": 67,
-      "screeningReason": "可申报事项；近 7 天发布。",
+      "screeningReason": "可申报事项。",
       "documentNumber": null,
       "discoveredAt": "2026-11-25T14:22:22.138Z",
       "sourceLinks": [
@@ -6718,10 +6824,10 @@
       "entryUrl": "https://kjt.hubei.gov.cn/kjdt/tzgg/",
       "healthStatus": "healthy",
       "pollIntervalMinutes": 120,
-      "lastCheckedAt": "2026-11-30T23:24:36.788Z",
-      "lastSuccessAt": "2026-11-30T23:24:36.788Z",
+      "lastCheckedAt": "2026-12-01T16:05:04.630Z",
+      "lastSuccessAt": "2026-12-01T16:05:04.630Z",
       "priority": 100,
-      "lastInsertedCount": 1,
+      "lastInsertedCount": 2,
       "loginExpiresAt": null,
       "lastErrorAt": null,
       "lastErrorMessage": null,
@@ -6735,8 +6841,8 @@
       "entryUrl": "https://kjj.wuhan.gov.cn/wmfw/tzgg/",
       "healthStatus": "healthy",
       "pollIntervalMinutes": 120,
-      "lastCheckedAt": "2026-11-30T23:24:37.919Z",
-      "lastSuccessAt": "2026-11-30T23:24:37.919Z",
+      "lastCheckedAt": "2026-12-01T16:05:05.374Z",
+      "lastSuccessAt": "2026-12-01T16:05:05.374Z",
       "priority": 95,
       "lastInsertedCount": 0,
       "loginExpiresAt": null,
@@ -6752,8 +6858,8 @@
       "entryUrl": "https://www.wehdz.gov.cn/2022/ggxw_68627/tz_68628/",
       "healthStatus": "healthy",
       "pollIntervalMinutes": 120,
-      "lastCheckedAt": "2026-11-30T23:24:40.790Z",
-      "lastSuccessAt": "2026-11-30T23:24:40.790Z",
+      "lastCheckedAt": "2026-12-01T16:05:08.135Z",
+      "lastSuccessAt": "2026-12-01T16:05:08.135Z",
       "priority": 94,
       "lastInsertedCount": 0,
       "loginExpiresAt": null,
@@ -6769,10 +6875,10 @@
       "entryUrl": "https://jxt.hubei.gov.cn/fbjd/zc/qtzdgkwj/gwfb/",
       "healthStatus": "healthy",
       "pollIntervalMinutes": 120,
-      "lastCheckedAt": "2026-11-30T23:24:52.966Z",
-      "lastSuccessAt": "2026-11-30T23:24:52.966Z",
+      "lastCheckedAt": "2026-12-01T16:05:13.818Z",
+      "lastSuccessAt": "2026-12-01T16:05:13.818Z",
       "priority": 93,
-      "lastInsertedCount": 0,
+      "lastInsertedCount": 1,
       "loginExpiresAt": null,
       "lastErrorAt": null,
       "lastErrorMessage": null,
@@ -6786,8 +6892,8 @@
       "entryUrl": "https://rst.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/",
       "healthStatus": "healthy",
       "pollIntervalMinutes": 120,
-      "lastCheckedAt": "2026-11-30T23:24:54.809Z",
-      "lastSuccessAt": "2026-11-30T23:24:54.809Z",
+      "lastCheckedAt": "2026-12-01T16:05:14.888Z",
+      "lastSuccessAt": "2026-12-01T16:05:14.888Z",
       "priority": 92,
       "lastInsertedCount": 0,
       "loginExpiresAt": null,
