@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T10:24:28.783Z",
+    "generatedAt": "2026-12-11T05:53:15.698Z",
     "scope": "湖北省与武汉市优先",
     "updateIntervalMinutes": 120,
-    "lastCollectionCount": 10,
-    "successfulSources": 1,
-    "failedSources": 4
+    "lastCollectionCount": 28,
+    "successfulSources": 5,
+    "failedSources": 0
   },
   "items": [
     {
@@ -5338,6 +5338,38 @@
       ]
     },
     {
+      "id": "east-lake-notices-e831a7fd79b2",
+      "title": "东湖新技术开发区2026年“名特优新”个体工商户认定名单信息公示",
+      "itemType": "application",
+      "regionName": "湖北省",
+      "cityName": "武汉市",
+      "publisherName": "武汉东湖新技术开发区管理委员会",
+      "summary": "根据《武汉市个体工商户分型分类精准帮扶提升发展质量工作实施方案》（武市监〔2024〕39号），经区市场监管局和相关部门审核并公示后，最终确认66家个体工商户为东湖新技术开发区2026年“名特优新”个体工商户。 序号 统一社会信用代码 个体工商户名称 名特优新类别 1 92420100MA4EFMLR39 武汉东湖新技术开发区明明生鲜超市 “知名”类 2 92420100MA4DX9UP6B 武汉东湖新技术开发区鑫佳源酒店 “知名”类 3 92420100MAD5UGCX9U 武汉东湖新技术开发区小思餐饮店（个体工商户） “知名”类 4 92420100MABW8AAF30 武汉东湖新技术开发区惠零零食店 “知名”类 5 92420100MABW9PMH23 武汉东湖新技术开发区杜泽群餐饮店（个体工商户） “知名”类 6 92420100MACDY80C6Q 武汉东湖新技术开发区宝澥餐饮店 “知名”类 7 92420100MA4DM29X94 武汉东湖开发区世纪购超市 “知名”类 8 92420100MABLR897X3 武汉东湖新技术开发区渔味轩餐饮店 “特色”类 9 92420100",
+      "applicationTargets": null,
+      "benefits": null,
+      "topics": [],
+      "publishedAt": "2026-12-08",
+      "deadlineAt": null,
+      "lifecycleStatus": "pending_deadline",
+      "verificationStatus": "official_verified",
+      "primaryUrl": "https://www.wehdz.gov.cn/2022/ggxw_68627/tz_68628/202612/t20261210_2892193.shtml",
+      "primarySourceType": "official_site",
+      "primarySourceName": "东湖高新区通知公告",
+      "sourceCount": 1,
+      "score": 67,
+      "screeningReason": "可申报事项；近 7 天发布。",
+      "documentNumber": null,
+      "discoveredAt": "2026-12-11T05:53:15.698Z",
+      "sourceLinks": [
+        {
+          "label": "打开官网原文",
+          "url": "https://www.wehdz.gov.cn/2022/ggxw_68627/tz_68628/202612/t20261210_2892193.shtml",
+          "sourceType": "official_site",
+          "sourceName": "东湖高新区通知公告"
+        }
+      ]
+    },
+    {
       "id": "east-lake-notices-0dd541737674",
       "title": "转发省质强办、省人社厅关于开展第十一届湖北省长江质量奖评选表彰活动的通知",
       "itemType": "application",
@@ -6959,8 +6991,8 @@
       "entryUrl": "https://kjt.hubei.gov.cn/kjdt/tzgg/",
       "healthStatus": "healthy",
       "pollIntervalMinutes": 120,
-      "lastCheckedAt": "2026-12-10T10:24:24.857Z",
-      "lastSuccessAt": "2026-12-10T10:24:24.857Z",
+      "lastCheckedAt": "2026-12-11T05:52:59.809Z",
+      "lastSuccessAt": "2026-12-11T05:52:59.809Z",
       "priority": 100,
       "lastInsertedCount": 0,
       "loginExpiresAt": null,
@@ -6974,16 +7006,16 @@
       "sourceType": "official_site",
       "publisherName": "武汉市科技创新局",
       "entryUrl": "https://kjj.wuhan.gov.cn/wmfw/tzgg/",
-      "healthStatus": "degraded",
+      "healthStatus": "healthy",
       "pollIntervalMinutes": 120,
-      "lastCheckedAt": "2026-12-10T10:24:25.570Z",
-      "lastSuccessAt": "2026-12-09T20:57:25.336Z",
+      "lastCheckedAt": "2026-12-11T05:53:00.722Z",
+      "lastSuccessAt": "2026-12-11T05:53:00.722Z",
       "priority": 95,
       "lastInsertedCount": 0,
       "loginExpiresAt": null,
-      "lastErrorAt": "2026-12-10T10:24:25.570Z",
-      "lastErrorMessage": "fetch failed",
-      "consecutiveFailures": 1
+      "lastErrorAt": null,
+      "lastErrorMessage": null,
+      "consecutiveFailures": 0
     },
     {
       "id": "east-lake-notices",
@@ -6991,16 +7023,16 @@
       "sourceType": "official_site",
       "publisherName": "武汉东湖新技术开发区管理委员会",
       "entryUrl": "https://www.wehdz.gov.cn/2022/ggxw_68627/tz_68628/",
-      "healthStatus": "degraded",
+      "healthStatus": "healthy",
       "pollIntervalMinutes": 120,
-      "lastCheckedAt": "2026-12-10T10:24:26.383Z",
-      "lastSuccessAt": "2026-12-09T20:57:28.041Z",
+      "lastCheckedAt": "2026-12-11T05:53:03.601Z",
+      "lastSuccessAt": "2026-12-11T05:53:03.601Z",
       "priority": 94,
-      "lastInsertedCount": 0,
+      "lastInsertedCount": 1,
       "loginExpiresAt": null,
-      "lastErrorAt": "2026-12-10T10:24:26.383Z",
-      "lastErrorMessage": "fetch failed",
-      "consecutiveFailures": 1
+      "lastErrorAt": null,
+      "lastErrorMessage": null,
+      "consecutiveFailures": 0
     },
     {
       "id": "hubei-jxt-files",
@@ -7008,16 +7040,16 @@
       "sourceType": "official_site",
       "publisherName": "湖北省经济和信息化厅",
       "entryUrl": "https://jxt.hubei.gov.cn/fbjd/zc/qtzdgkwj/gwfb/",
-      "healthStatus": "degraded",
+      "healthStatus": "healthy",
       "pollIntervalMinutes": 120,
-      "lastCheckedAt": "2026-12-10T10:24:27.964Z",
-      "lastSuccessAt": "2026-12-09T20:57:36.195Z",
+      "lastCheckedAt": "2026-12-11T05:53:14.382Z",
+      "lastSuccessAt": "2026-12-11T05:53:14.382Z",
       "priority": 93,
       "lastInsertedCount": 0,
       "loginExpiresAt": null,
-      "lastErrorAt": "2026-12-10T10:24:27.964Z",
-      "lastErrorMessage": "fetch failed",
-      "consecutiveFailures": 1
+      "lastErrorAt": null,
+      "lastErrorMessage": null,
+      "consecutiveFailures": 0
     },
     {
       "id": "hubei-rst-files",
@@ -7025,16 +7057,16 @@
       "sourceType": "official_site",
       "publisherName": "湖北省人力资源和社会保障厅",
       "entryUrl": "https://rst.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/",
-      "healthStatus": "degraded",
+      "healthStatus": "healthy",
       "pollIntervalMinutes": 120,
-      "lastCheckedAt": "2026-12-10T10:24:28.698Z",
-      "lastSuccessAt": "2026-12-09T20:57:37.818Z",
+      "lastCheckedAt": "2026-12-11T05:53:15.605Z",
+      "lastSuccessAt": "2026-12-11T05:53:15.605Z",
       "priority": 92,
       "lastInsertedCount": 0,
       "loginExpiresAt": null,
-      "lastErrorAt": "2026-12-10T10:24:28.698Z",
-      "lastErrorMessage": "fetch failed",
-      "consecutiveFailures": 1
+      "lastErrorAt": null,
+      "lastErrorMessage": null,
+      "consecutiveFailures": 0
     },
     {
       "id": "wechat-hubei-publish",
