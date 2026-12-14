@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-13T23:47:57.928Z",
+    "generatedAt": "2026-12-14T14:02:55.426Z",
     "scope": "湖北省与武汉市优先",
     "updateIntervalMinutes": 120,
     "lastCollectionCount": 29,
@@ -2658,6 +2658,42 @@
           "url": "https://mp.weixin.qq.com/s/4tzSn5DZSVghOIbdFYPYUA",
           "sourceType": "wechat",
           "sourceName": "武汉科技创新"
+        }
+      ]
+    },
+    {
+      "id": "east-lake-notices-443b564c8a43",
+      "title": "关于转发《市经信局关于开展制造业中试验证需求征集工作的通知》的通知",
+      "itemType": "application",
+      "regionName": "湖北省",
+      "cityName": "武汉市",
+      "publisherName": "武汉东湖新技术开发区管理委员会",
+      "summary": "区内各企业：现转发《市经信局关于开展制造业中试验证需求征集工作的通知》（见附件），请科技和创新型中小企业、专精特新中小企业、专精特新“小巨人”企业等相关制造业企业，于2026年12月31日前登录制造业中试数字化服务平台（https://zhongshi.ceprei.com），在需求征集模块完成填报。需求描述应重点突出、严谨准确、真实有效，不得涉及国家秘密，涉及商业秘密的应脱敏处理。请完成线上填报的企业将《制造业中试验证需求征集表》盖章PDF版及Word版于2027年1月4日前报送至dhtzjg@yeah.net，文件名和邮件主题备注企业名+制造业中试验证需求征集表。联系方式：高新区企服局 65525809地 址：东湖高新区政务服务中心7号楼7018 附件：市经信局关于开展制造业中试验证需求征集工作的通知.pdf武汉东湖新技术开发区 企业服务和重点项目推进局2026年12月14日",
+      "applicationTargets": null,
+      "benefits": null,
+      "topics": [
+        "科技企业",
+        "成果转化",
+        "智能制造"
+      ],
+      "publishedAt": "2026-12-14",
+      "deadlineAt": null,
+      "lifecycleStatus": "pending_deadline",
+      "verificationStatus": "official_verified",
+      "primaryUrl": "https://www.wehdz.gov.cn/2022/ggxw_68627/tz_68628/202612/t20261214_2893776.shtml",
+      "primarySourceType": "official_site",
+      "primarySourceName": "东湖高新区通知公告",
+      "sourceCount": 1,
+      "score": 83,
+      "screeningReason": "可申报事项；命中重点产业或企业关键词；近 7 天发布。",
+      "documentNumber": null,
+      "discoveredAt": "2026-12-14T14:02:55.426Z",
+      "sourceLinks": [
+        {
+          "label": "打开官网原文",
+          "url": "https://www.wehdz.gov.cn/2022/ggxw_68627/tz_68628/202612/t20261214_2893776.shtml",
+          "sourceType": "official_site",
+          "sourceName": "东湖高新区通知公告"
         }
       ]
     },
@@ -6699,6 +6735,41 @@
       ]
     },
     {
+      "id": "east-lake-notices-cb0626976dd6",
+      "title": "关于组织开展中小企业特色产业集群培育工作的通知",
+      "itemType": "policy",
+      "regionName": "湖北省",
+      "cityName": "武汉市",
+      "publisherName": "武汉东湖新技术开发区管理委员会",
+      "summary": "各有关单位：根据武汉市经济和信息化局《关于组织开展我市中小企业特色产业集群培育工作的通知》的精神，为做好2027年国家级、省级中小企业特色产业集群培育工作，重点围绕“965”产业体系和“555X”先进制造业体系，储备一批产业集中度高、研发实力强、发展潜力大的国家级、省级中小企业特色产业集群后备力量，现开展中小企业特色产业集群摸底工作。一、基本条件（一）主导产业明确集群主导产业为我区支柱或特色产业，符合国家产业政策和行业发展规划要求，发展水平位居细分领域全国前列，有较高的集群品牌度，占地面积一般不超过100平方公里，具有一定的产值规模，其中中小企业产值占集群产值60%以上，主导产业占集群总产值比例高于60%。（二）企业聚集度较高集群拥有一定数量的中小企业，并持续开展优质中小企业梯度培育工作，主导产业中培育出一定数量的专精特新中小企业、创新型中小企业或国家高新技术企业。（三）实施市场化运营集群拥有市场化运营、管理或投资机构，拥有较为完善的运营管理工作机制，服务资源丰富、服务能力较强、在企业和企业、企业和政府之间发挥了较好的桥梁纽带作用。（四）产业链协同高效集群产业链布局合理，产业链上下游企",
+      "applicationTargets": null,
+      "benefits": null,
+      "topics": [
+        "科技企业",
+        "智能制造"
+      ],
+      "publishedAt": "2026-12-14",
+      "deadlineAt": null,
+      "lifecycleStatus": "evergreen",
+      "verificationStatus": "official_verified",
+      "primaryUrl": "https://www.wehdz.gov.cn/2022/ggxw_68627/tz_68628/202612/t20261214_2894040.shtml",
+      "primarySourceType": "official_site",
+      "primarySourceName": "东湖高新区通知公告",
+      "sourceCount": 1,
+      "score": 63,
+      "screeningReason": "命中重点产业或企业关键词；近 7 天发布。",
+      "documentNumber": null,
+      "discoveredAt": "2026-12-14T14:02:55.426Z",
+      "sourceLinks": [
+        {
+          "label": "打开官网原文",
+          "url": "https://www.wehdz.gov.cn/2022/ggxw_68627/tz_68628/202612/t20261214_2894040.shtml",
+          "sourceType": "official_site",
+          "sourceName": "东湖高新区通知公告"
+        }
+      ]
+    },
+    {
       "id": "east-lake-notices-438a4136ff44",
       "title": "关于转发《省科技厅关于开展2027年前沿技术领域科技创新技术问题调研摸底的通知》的通知",
       "itemType": "policy",
@@ -7023,8 +7094,8 @@
       "entryUrl": "https://kjt.hubei.gov.cn/kjdt/tzgg/",
       "healthStatus": "healthy",
       "pollIntervalMinutes": 120,
-      "lastCheckedAt": "2026-12-13T23:47:44.241Z",
-      "lastSuccessAt": "2026-12-13T23:47:44.241Z",
+      "lastCheckedAt": "2026-12-14T14:02:38.399Z",
+      "lastSuccessAt": "2026-12-14T14:02:38.399Z",
       "priority": 100,
       "lastInsertedCount": 0,
       "loginExpiresAt": null,
@@ -7040,8 +7111,8 @@
       "entryUrl": "https://kjj.wuhan.gov.cn/wmfw/tzgg/",
       "healthStatus": "healthy",
       "pollIntervalMinutes": 120,
-      "lastCheckedAt": "2026-12-13T23:47:45.235Z",
-      "lastSuccessAt": "2026-12-13T23:47:45.235Z",
+      "lastCheckedAt": "2026-12-14T14:02:39.386Z",
+      "lastSuccessAt": "2026-12-14T14:02:39.386Z",
       "priority": 95,
       "lastInsertedCount": 0,
       "loginExpiresAt": null,
@@ -7057,10 +7128,10 @@
       "entryUrl": "https://www.wehdz.gov.cn/2022/ggxw_68627/tz_68628/",
       "healthStatus": "healthy",
       "pollIntervalMinutes": 120,
-      "lastCheckedAt": "2026-12-13T23:47:47.999Z",
-      "lastSuccessAt": "2026-12-13T23:47:47.999Z",
+      "lastCheckedAt": "2026-12-14T14:02:42.226Z",
+      "lastSuccessAt": "2026-12-14T14:02:42.226Z",
       "priority": 94,
-      "lastInsertedCount": 0,
+      "lastInsertedCount": 2,
       "loginExpiresAt": null,
       "lastErrorAt": null,
       "lastErrorMessage": null,
@@ -7074,8 +7145,8 @@
       "entryUrl": "https://jxt.hubei.gov.cn/fbjd/zc/qtzdgkwj/gwfb/",
       "healthStatus": "healthy",
       "pollIntervalMinutes": 120,
-      "lastCheckedAt": "2026-12-13T23:47:56.378Z",
-      "lastSuccessAt": "2026-12-13T23:47:56.378Z",
+      "lastCheckedAt": "2026-12-14T14:02:53.731Z",
+      "lastSuccessAt": "2026-12-14T14:02:53.731Z",
       "priority": 93,
       "lastInsertedCount": 0,
       "loginExpiresAt": null,
@@ -7091,8 +7162,8 @@
       "entryUrl": "https://rst.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/",
       "healthStatus": "healthy",
       "pollIntervalMinutes": 120,
-      "lastCheckedAt": "2026-12-13T23:47:57.811Z",
-      "lastSuccessAt": "2026-12-13T23:47:57.811Z",
+      "lastCheckedAt": "2026-12-14T14:02:55.336Z",
+      "lastSuccessAt": "2026-12-14T14:02:55.336Z",
       "priority": 92,
       "lastInsertedCount": 0,
       "loginExpiresAt": null,
