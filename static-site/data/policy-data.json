@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generatedAt": "2026-12-19T21:18:27.010Z",
+    "generatedAt": "2026-12-20T00:57:51.214Z",
     "scope": "湖北省与武汉市优先",
     "updateIntervalMinutes": 120,
-    "lastCollectionCount": 25,
-    "successfulSources": 5,
-    "failedSources": 0
+    "lastCollectionCount": 22,
+    "successfulSources": 3,
+    "failedSources": 2
   },
   "items": [
     {
@@ -7094,8 +7094,8 @@
       "entryUrl": "https://kjt.hubei.gov.cn/kjdt/tzgg/",
       "healthStatus": "healthy",
       "pollIntervalMinutes": 120,
-      "lastCheckedAt": "2026-12-19T21:18:13.425Z",
-      "lastSuccessAt": "2026-12-19T21:18:13.425Z",
+      "lastCheckedAt": "2026-12-20T00:57:37.685Z",
+      "lastSuccessAt": "2026-12-20T00:57:37.685Z",
       "priority": 100,
       "lastInsertedCount": 0,
       "loginExpiresAt": null,
@@ -7109,16 +7109,16 @@
       "sourceType": "official_site",
       "publisherName": "武汉市科技创新局",
       "entryUrl": "https://kjj.wuhan.gov.cn/wmfw/tzgg/",
-      "healthStatus": "healthy",
+      "healthStatus": "degraded",
       "pollIntervalMinutes": 120,
-      "lastCheckedAt": "2026-12-19T21:18:14.330Z",
+      "lastCheckedAt": "2026-12-20T00:57:38.184Z",
       "lastSuccessAt": "2026-12-19T21:18:14.330Z",
       "priority": 95,
       "lastInsertedCount": 0,
       "loginExpiresAt": null,
-      "lastErrorAt": null,
-      "lastErrorMessage": null,
-      "consecutiveFailures": 0
+      "lastErrorAt": "2026-12-20T00:57:38.184Z",
+      "lastErrorMessage": "fetch failed",
+      "consecutiveFailures": 1
     },
     {
       "id": "east-lake-notices",
@@ -7126,16 +7126,16 @@
       "sourceType": "official_site",
       "publisherName": "武汉东湖新技术开发区管理委员会",
       "entryUrl": "https://www.wehdz.gov.cn/2022/ggxw_68627/tz_68628/",
-      "healthStatus": "healthy",
+      "healthStatus": "degraded",
       "pollIntervalMinutes": 120,
-      "lastCheckedAt": "2026-12-19T21:18:17.313Z",
+      "lastCheckedAt": "2026-12-20T00:57:38.859Z",
       "lastSuccessAt": "2026-12-19T21:18:17.313Z",
       "priority": 94,
       "lastInsertedCount": 0,
       "loginExpiresAt": null,
-      "lastErrorAt": null,
-      "lastErrorMessage": null,
-      "consecutiveFailures": 0
+      "lastErrorAt": "2026-12-20T00:57:38.859Z",
+      "lastErrorMessage": "fetch failed",
+      "consecutiveFailures": 1
     },
     {
       "id": "hubei-jxt-files",
@@ -7145,8 +7145,8 @@
       "entryUrl": "https://jxt.hubei.gov.cn/fbjd/zc/qtzdgkwj/gwfb/",
       "healthStatus": "healthy",
       "pollIntervalMinutes": 120,
-      "lastCheckedAt": "2026-12-19T21:18:25.373Z",
-      "lastSuccessAt": "2026-12-19T21:18:25.373Z",
+      "lastCheckedAt": "2026-12-20T00:57:49.566Z",
+      "lastSuccessAt": "2026-12-20T00:57:49.566Z",
       "priority": 93,
       "lastInsertedCount": 0,
       "loginExpiresAt": null,
@@ -7162,8 +7162,8 @@
       "entryUrl": "https://rst.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/",
       "healthStatus": "healthy",
       "pollIntervalMinutes": 120,
-      "lastCheckedAt": "2026-12-19T21:18:26.889Z",
-      "lastSuccessAt": "2026-12-19T21:18:26.889Z",
+      "lastCheckedAt": "2026-12-20T00:57:51.100Z",
+      "lastSuccessAt": "2026-12-20T00:57:51.100Z",
       "priority": 92,
       "lastInsertedCount": 0,
       "loginExpiresAt": null,
