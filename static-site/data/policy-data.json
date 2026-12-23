@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23T02:20:31.627Z",
+    "generatedAt": "2026-12-23T11:29:31.291Z",
     "scope": "湖北省与武汉市优先",
     "updateIntervalMinutes": 120,
-    "lastCollectionCount": 26,
-    "successfulSources": 5,
-    "failedSources": 0
+    "lastCollectionCount": 16,
+    "successfulSources": 4,
+    "failedSources": 1
   },
   "items": [
     {
@@ -4323,6 +4323,40 @@
       ]
     },
     {
+      "id": "east-lake-notices-ae81b5c7adea",
+      "title": "东湖高新区关于2025年度现代服务业政策 “支持举办重大活动”拟兑现结果的公示",
+      "itemType": "application",
+      "regionName": "湖北省",
+      "cityName": "武汉市",
+      "publisherName": "武汉东湖新技术开发区管理委员会",
+      "summary": "各有关单位：根据《东湖高新区关于推进现代服务业高质量发展的实施方案》（武新管〔2025〕14号）和《2025年度东湖高新区现代服务业高质量发展政策申报指南》有关规定，经企业申报、实地走访、第三方审计核查等程序，现将2025年度“支持举办重大活动”奖励拟兑现结果予以公示（详见附件）。公示期为2026年12月23日至12月29日，共5个工作日。如有异议，请于2026年12月29日下午17:30前将书面意见（盖公司/单位公章）反馈至宣传部，逾期不予受理。联系电话：027-65563367联系邮箱：1320248918@qq.com附件：2025年度东湖高新区重大活动奖励拟支持企业名单中共武汉东湖新技术开发区工作委员会宣传部2026年12月23日",
+      "applicationTargets": null,
+      "benefits": null,
+      "topics": [
+        "惠企资金"
+      ],
+      "publishedAt": "2026-12-23",
+      "deadlineAt": null,
+      "lifecycleStatus": "pending_deadline",
+      "verificationStatus": "official_verified",
+      "primaryUrl": "https://www.wehdz.gov.cn/2022/ggxw_68627/tz_68628/202612/t20261223_2902260.shtml",
+      "primarySourceType": "official_site",
+      "primarySourceName": "东湖高新区通知公告",
+      "sourceCount": 1,
+      "score": 77,
+      "screeningReason": "可申报事项；存在明确资金或奖励信号；近 7 天发布。",
+      "documentNumber": null,
+      "discoveredAt": "2026-12-23T11:29:31.291Z",
+      "sourceLinks": [
+        {
+          "label": "打开官网原文",
+          "url": "https://www.wehdz.gov.cn/2022/ggxw_68627/tz_68628/202612/t20261223_2902260.shtml",
+          "sourceType": "official_site",
+          "sourceName": "东湖高新区通知公告"
+        }
+      ]
+    },
+    {
       "id": "east-lake-notices-5a2ff860a557",
       "title": "关于东湖高新区2026年度软件和信息技术服务业发展奖补资金审核结果（第一批） 公示的通知",
       "itemType": "application",
@@ -5439,6 +5473,74 @@
           "url": "https://kjt.hubei.gov.cn/kjdt/tzgg/202607/t20260701_5967857.shtml",
           "sourceType": "official_site",
           "sourceName": "湖北省科技厅通知公告"
+        }
+      ]
+    },
+    {
+      "id": "east-lake-notices-4b6c06f97968",
+      "title": "东湖高新区关于高端诊疗装备整机系统关键节点重大项目任务揭榜结果的公示",
+      "itemType": "application",
+      "regionName": "湖北省",
+      "cityName": "武汉市",
+      "publisherName": "武汉东湖新技术开发区管理委员会",
+      "summary": "为深入实施创新驱动发展战略，进一步巩固东湖高新区高端医疗器械产业优势，根据《东湖高新区先进制造业“揭榜挂帅”重大项目专项实施办法（试行）》（武新管〔2026〕10 号）等文件精神，生物城会同发改局、财政局、科创局、企服局、投促局组织实施了高端诊疗装备整机系统关键节点重大项目任务。现将高端诊疗装备整机系统关键节点重大项目任务揭榜结果予以公示（见附件）。公示期为2026年12月23日-12月29日。公示期间，如对公示情况有异议，请于公示期内向生物城提出书面意见，单位反映情况要加盖公章，个人反映情况要签署真实姓名并留下真实的联系方式、地址，逾期不予受理。 联系方式：生物城 027-87205089联系地址：武汉东湖高新区高新大道666号B11栋206室 附件：东湖高新区关于高端诊疗装备整机系统关键节点重大项目任务的揭榜结果 武汉国家生物产业基地建设服务中心2026年12月23日",
+      "applicationTargets": null,
+      "benefits": null,
+      "topics": [
+        "智能制造"
+      ],
+      "publishedAt": "2026-12-23",
+      "deadlineAt": null,
+      "lifecycleStatus": "pending_deadline",
+      "verificationStatus": "official_verified",
+      "primaryUrl": "https://www.wehdz.gov.cn/2022/ggxw_68627/tz_68628/202612/t20261223_2902194.shtml",
+      "primarySourceType": "official_site",
+      "primarySourceName": "东湖高新区通知公告",
+      "sourceCount": 1,
+      "score": 67,
+      "screeningReason": "可申报事项；近 7 天发布。",
+      "documentNumber": null,
+      "discoveredAt": "2026-12-23T11:29:31.291Z",
+      "sourceLinks": [
+        {
+          "label": "打开官网原文",
+          "url": "https://www.wehdz.gov.cn/2022/ggxw_68627/tz_68628/202612/t20261223_2902194.shtml",
+          "sourceType": "official_site",
+          "sourceName": "东湖高新区通知公告"
+        }
+      ]
+    },
+    {
+      "id": "east-lake-notices-f60555e7bd01",
+      "title": "东湖高新区关于高性能医疗影像设备关键节点重大项目任务揭榜结果的公示",
+      "itemType": "application",
+      "regionName": "湖北省",
+      "cityName": "武汉市",
+      "publisherName": "武汉东湖新技术开发区管理委员会",
+      "summary": "为深入实施创新驱动发展战略，进一步巩固东湖高新区高端医疗器械产业优势，根据《东湖高新区先进制造业“揭榜挂帅”重大项目专项实施办法（试行）》（武新管〔2026〕10 号）等文件精神，生物城会同发改局、财政局、科创局、企服局、投促局组织实施了高性能医疗影像设备关键节点重大项目任务。现将高性能医疗影像设备关键节点重大项目任务揭榜结果予以公示（见附件）。公示期为2026年12月23日-12月29日。公示期间，如对公示情况有异议，请于公示期内向生物城提出书面意见，单位反映情况要加盖公章，个人反映情况要签署真实姓名并留下真实的联系方式、地址，逾期不予受理。 联系方式：生物城 027-87205089联系地址：武汉东湖高新区高新大道666号B11栋206室 附件：东湖高新区关于高性能医疗影像设备关键节点重大项目任务的揭榜结果 武汉国家生物产业基地建设服务中心2026年12月23日",
+      "applicationTargets": null,
+      "benefits": null,
+      "topics": [
+        "智能制造"
+      ],
+      "publishedAt": "2026-12-23",
+      "deadlineAt": null,
+      "lifecycleStatus": "pending_deadline",
+      "verificationStatus": "official_verified",
+      "primaryUrl": "https://www.wehdz.gov.cn/2022/ggxw_68627/tz_68628/202612/t20261223_2902187.shtml",
+      "primarySourceType": "official_site",
+      "primarySourceName": "东湖高新区通知公告",
+      "sourceCount": 1,
+      "score": 67,
+      "screeningReason": "可申报事项；近 7 天发布。",
+      "documentNumber": null,
+      "discoveredAt": "2026-12-23T11:29:31.291Z",
+      "sourceLinks": [
+        {
+          "label": "打开官网原文",
+          "url": "https://www.wehdz.gov.cn/2022/ggxw_68627/tz_68628/202612/t20261223_2902187.shtml",
+          "sourceType": "official_site",
+          "sourceName": "东湖高新区通知公告"
         }
       ]
     },
@@ -7197,8 +7299,8 @@
       "entryUrl": "https://kjt.hubei.gov.cn/kjdt/tzgg/",
       "healthStatus": "healthy",
       "pollIntervalMinutes": 120,
-      "lastCheckedAt": "2026-12-23T02:20:15.705Z",
-      "lastSuccessAt": "2026-12-23T02:20:15.705Z",
+      "lastCheckedAt": "2026-12-23T11:29:26.366Z",
+      "lastSuccessAt": "2026-12-23T11:29:26.366Z",
       "priority": 100,
       "lastInsertedCount": 0,
       "loginExpiresAt": null,
@@ -7214,8 +7316,8 @@
       "entryUrl": "https://kjj.wuhan.gov.cn/wmfw/tzgg/",
       "healthStatus": "healthy",
       "pollIntervalMinutes": 120,
-      "lastCheckedAt": "2026-12-23T02:20:16.627Z",
-      "lastSuccessAt": "2026-12-23T02:20:16.627Z",
+      "lastCheckedAt": "2026-12-23T11:29:27.161Z",
+      "lastSuccessAt": "2026-12-23T11:29:27.161Z",
       "priority": 95,
       "lastInsertedCount": 0,
       "loginExpiresAt": null,
@@ -7231,10 +7333,10 @@
       "entryUrl": "https://www.wehdz.gov.cn/2022/ggxw_68627/tz_68628/",
       "healthStatus": "healthy",
       "pollIntervalMinutes": 120,
-      "lastCheckedAt": "2026-12-23T02:20:19.209Z",
-      "lastSuccessAt": "2026-12-23T02:20:19.209Z",
+      "lastCheckedAt": "2026-12-23T11:29:29.273Z",
+      "lastSuccessAt": "2026-12-23T11:29:29.273Z",
       "priority": 94,
-      "lastInsertedCount": 1,
+      "lastInsertedCount": 3,
       "loginExpiresAt": null,
       "lastErrorAt": null,
       "lastErrorMessage": null,
@@ -7246,16 +7348,16 @@
       "sourceType": "official_site",
       "publisherName": "湖北省经济和信息化厅",
       "entryUrl": "https://jxt.hubei.gov.cn/fbjd/zc/qtzdgkwj/gwfb/",
-      "healthStatus": "healthy",
+      "healthStatus": "degraded",
       "pollIntervalMinutes": 120,
-      "lastCheckedAt": "2026-12-23T02:20:29.898Z",
+      "lastCheckedAt": "2026-12-23T11:29:30.538Z",
       "lastSuccessAt": "2026-12-23T02:20:29.898Z",
       "priority": 93,
       "lastInsertedCount": 0,
       "loginExpiresAt": null,
-      "lastErrorAt": null,
-      "lastErrorMessage": null,
-      "consecutiveFailures": 0
+      "lastErrorAt": "2026-12-23T11:29:30.538Z",
+      "lastErrorMessage": "fetch failed",
+      "consecutiveFailures": 1
     },
     {
       "id": "hubei-rst-files",
@@ -7265,8 +7367,8 @@
       "entryUrl": "https://rst.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/",
       "healthStatus": "healthy",
       "pollIntervalMinutes": 120,
-      "lastCheckedAt": "2026-12-23T02:20:31.538Z",
-      "lastSuccessAt": "2026-12-23T02:20:31.538Z",
+      "lastCheckedAt": "2026-12-23T11:29:31.193Z",
+      "lastSuccessAt": "2026-12-23T11:29:31.193Z",
       "priority": 92,
       "lastInsertedCount": 0,
       "loginExpiresAt": null,
